@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+  font-family: Outlit;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active hr{
+  display: block;
+}
+
+.bgprimary{
+  background-color: "#5f6FFF";
+
+
+}
+::-webkit-scrollbar{
+  @apply hidden
+}
+
+@media(max-width:740px){
+  .active li{
+    @apply text-white bg-[#5f6FFF]
+  }
+}
