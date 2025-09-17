@@ -20,9 +20,9 @@ const Myappitment = () => {
                 <p className='text-neutral-800 font-semibold'>{item.name}</p>
                 <p >{item.speciality}</p>
                 <p className='text-zinc-700 font-medium mt-1'>Address:</p>
-                <p className='text-xs'>{item.address.line1}</p>
-                <p className='text-xs'>{item.address.line2}</p>
-                <p className='text-xs mt-1'><span className='text-sm  text-neutral-700 font-medium'>Date & Time:</span>25,July,2024 | 8:30PM</p>
+                <p className='text-xs'>240</p>
+                <p className='text-xs'>Bareilly</p>
+                <p className='text-xs mt-1'><span className='text-sm  text-neutral-700 font-medium'>Date & Time:</span>23,May,2025 | 8:30PM</p>
               </div>
 
               <div></div>
